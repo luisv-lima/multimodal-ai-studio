@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc-1",
+    "title": "Acessibilidade Digital e Audiodescrição",
+    "content": "A audiodescrição transforma elementos visuais de imagens, gráficos e slides em texto descritivo e áudio falado, garantindo inclusão para estudantes com deficiência visual em ambientes virtuais de aprendizagem.",
+    "content_en": "Audio description transforms visual elements of images, charts, and slides into descriptive text and spoken audio, ensuring inclusion for visually impaired students in virtual learning environments."
+  },
+  {
+    "id": "doc-2",
+    "title": "Arquitetura Multimodal Local",
+    "content": "O Multimodal AI Studio utiliza modelos leves executados localmente: ViT-GPT2 no navegador para visão computacional, Opus-MT no Node.js para tradução e MMS-TTS em Python Flask para síntese de voz sem depender de APIs pagas.",
+    "content_en": "Multimodal AI Studio uses lightweight models running locally: ViT-GPT2 in the browser for computer vision, Opus-MT in Node.js for translation, and MMS-TTS in Python Flask for speech synthesis without paid APIs."
+  },
+  {
+    "id": "doc-3",
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "content": "O módulo RAG converte documentos pedagógicos em vetores semânticos usando o modelo all-MiniLM-L6-v2, recupera os trechos mais relevantes por similaridade de cosseno e gera respostas contextualizadas com o modelo LaMini-Flan-T5.",
+    "content_en": "The RAG module converts educational documents into semantic vectors using all-MiniLM-L6-v2, retrieves the most relevant passages via cosine similarity, and generates contextualized answers with LaMini-Flan-T5."
+  },
+  {
+    "id": "doc-4",
+    "title": "Otimização sem GPU e Containerização",
+    "content": "Para operar em computadores convencionais sem GPU, os modelos utilizam quantização ONNX de 8 bits e arquitetura desacoplada em microsserviços orquestrados via Docker Compose.",
+    "content_en": "To operate on conventional computers without a GPU, the models use 8-bit ONNX quantization and a decoupled microservices architecture orchestrated via Docker Compose."
+  }
+]

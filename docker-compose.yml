@@ -1,0 +1,21 @@
+services:
+  tts-service:
+    build: ./tts-service
+    ports:
+      - "5000:5000"
+
+  backend:
+    build: ./backend
+    ports:
+      - "3001:3001"
+    environment:
+      - TTS_URL=http://tts-service:5000
+    depends_on:
+      - tts-service
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
